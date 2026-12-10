@@ -1,102 +1,60 @@
-<h1 align="center">🚀 Mahmoud Ramadan</h1>
-<h3 align="center">AI-Powered Full-Stack Developer | SaaS & POS Architect | Flutter & React Expert</h3>
-
-<p align="center">
-  <a href="mailto:mr3722722@gmail.com"><img src="https://img.shields.io/badge/Email-mr3722722%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/mahmoud-ramadan-dev"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/MahmoudRamadan123"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=MahmoudRamadan123&label=Profile+Views&color=0e75b6&style=for-the-badge" alt="GitHub profile views" />
-</p>
-
----
-
-## 🔍 **SEO-Optimized Professional Summary**
-
-**AI/ML Full-Stack Developer** specializing in **SaaS platforms, POS systems, and cross-platform mobile apps** with 5+ years of experience. Proven expertise in:
-
-- **End-to-End Development**: 30+ deployed web/mobile apps in healthcare, fintech, and e-commerce
-- **AI Integration**: BERT, TensorFlow, and OpenCV for intelligent automation
-- **Scalable Architecture**: Designed HR/automotive SaaS with **Firebase, Next.js, Laravel**
-- **Freelance Leadership**: Delivered solutions for clients in **USA, France, UK, Lebanon**
-
-📍 **Barja, Lebanon** | 📞 +961 81 007 432 | ✉️ [mr3722722@gmail.com](mailto:mr3722722@gmail.com)
-
----
-
-## 🛠 **Technical Stack** (Keyword-Optimized)
-
-| Category       | Technologies                                                                 |
-|----------------|------------------------------------------------------------------------------|
-| **Frontend**   | React.js, Next.js, TailwindCSS, Flutter, React Native, Android (Java)        |
-| **Backend**    | Node.js, NestJS, FastAPI, Laravel, Firebase Functions, Next.js API Routes    |
-| **AI/ML**      | Python, TensorFlow, PyTorch, BERT, OpenCV, Scikit-learn, HuggingFace        |
-| **Mobile**     | Flutter (iOS/Android), React Native, Firebase Auth, Push Notifications      |
-| **DevOps**     | Docker, AWS, Firebase Hosting, CI/CD, GitHub Actions                        |
-| **Databases**  | MySQL, MongoDB, Firestore, SQLite, MS Access                                |
-| **APIs**       | Stripe, Google Maps, Twilio, CRM integrations, Financial APIs               |
-
----
-
-## 💡 **Featured Projects (SEO Keywords Included)**
-
-### 🏆 **Top 3 Projects**
-1. **AI-Powered POS System**  
-   - Flutter + SQLite tablet app with Bluetooth printing & inventory analytics  
-   - **Keywords**: _Flutter POS, Inventory Management, Cross-platform Retail Solution_
-
-2. **Workforce360 HR SaaS**  
-   - Next.js + Firebase HR platform with payroll/attendance modules  
-   - **Keywords**: _HR Tech, SaaS Architecture, Firebase Backend_
-
-3. **3D Virtual Dressing Room**  
-   - Blender + Python AI for AR garment try-on  
-   - **Keywords**: _AI Fashion Tech, Computer Vision, 3D Modeling_
-
-### 📂 **Project Showcase**
-| Project | Tech Stack | Live Demo |
-|---------|------------|-----------|
-| [Medication Reminder App](https://github.com/...) | React Native, Next.js | [Demo]() |
-| [DoBodyShop SaaS](https://github.com/...) | Laravel, Firebase | [Demo]() |
-| [BERT Chatbot](https://github.com/...) | Python, HuggingFace | [Demo]() |
-
----
-
-## 📈 **GitHub Stats & Activity**
-
 <div align="center">
-  
-  ![GitHub Streak](https://streak-stats.demolab.com?user=MahmoudRamadan123&theme=react&border_radius=5)
-  
-  ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MahmoudRamadan123&layout=compact&theme=react&hide_border=true)
-  
-  ![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=MahmoudRamadan123&theme=react-dark&hide_border=true&area=true)
+
+# Mahmoud Ramadan
+
+**Chief Technology Officer · Full-Stack & AI Engineer**
+
+Healthcare & Medicare SaaS · Childcare Platforms · 70+ projects delivered
+
+[LinkedIn](https://www.linkedin.com/in/mahmoud-ramadan-dev) · [Tiflicare](https://www.tiflicare.com) · [Helpha](https://www.helpha.com) · [Email](mailto:mr3722722@gmail.com)
 
 </div>
 
 ---
 
-## 🌟 **Career Highlights**
+I'm a hands-on CTO and full-stack engineer with 6+ years of experience building SaaS products end to end — architecture, code, hiring and launch. I lead technology at **Helpha** (US Medicare insurance) and **Tiflicare** (childcare management), and I've delivered **70+ freelance projects** since 2020 across web, mobile, AI/ML and desktop.
 
-- **30+ Production Apps**: Delivered solutions for 15+ international clients
-- **AI Efficiency Gains**: Built bots improving workflow speed by 300%
-- **Mentorship**: Trained 100+ developers in React/Flutter/AI
-- **SaaS Architecture**: Designed 4 scalable platforms with >10k monthly users
+### What I do
 
----
+- **Technology leadership** — product strategy, architecture, engineering standards and team building.
+- **Full-stack development** — React, Next.js, Node.js, TypeScript, Laravel/PHP, REST APIs and SQL.
+- **Mobile** — React Native and Flutter apps for iOS and Android.
+- **AI/ML** — practical features with TensorFlow, OpenCV and LLM integrations.
+- **Growth engineering** — performance, accessibility and technical SEO.
 
-## 📚 **Education & Certifications**
+### Current roles
 
-🎓 **B.Sc Computer Science** - Rafik Hariri University (2021-2025)  
-📜 **Certifications**: 
-- **AI**: CS50 AI, TensorFlow Developer, PyTorch Fundamentals
-- **Web**: Advanced React, Next.js Certified, Laravel Expert
-- **Mobile**: Flutter SDK Specialist, React Native Masterclass
+| Company | Role | Focus |
+| --- | --- | --- |
+| [Helpha](https://www.helpha.com) | Chief Technology Officer | US Medicare plan comparison and insurance advisory platform |
+| [Tiflicare](https://www.tiflicare.com) | Chief Technology Officer | Childcare and nursery management SaaS for schools, teachers and parents |
 
----
+### Selected work
 
-## 📬 **Let's Collaborate**
+- **Helpha** — Medicare Advantage, Medigap, Part D and SNP comparison, lead generation and licensed-agent workflows.
+- **Tiflicare** — billing, staff scheduling, attendance, parent communication and daily reports for childcare centres.
+- **LibertyWeather** — AI weather and storm-alert platform ([live demo](https://libertyweather.vercel.app)).
+- **Morfity / GrowCRM** — real-estate agency management systems with leads, inventory, invoicing and analytics.
 
-🔗 **Portfolio**: [YourPortfolio.com]() (Recommended)  
-📧 **Email**: [mr3722722@gmail.com](mailto:mr3722722@gmail.com)  
-💼 **LinkedIn**: [linkedin.com/in/mahmoud-ramadan-dev](https://linkedin.com/in/mahmoud-ramadan-dev)  
-📱 **Phone**: +961 81 007 432  
+### Tech stack
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+### GitHub
+
+Most of my commercial work lives in private repositories. The public repos here are selected projects and experiments.
+
+The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/mahmoud-ramadan-dev).
