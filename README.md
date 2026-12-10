@@ -34,7 +34,8 @@ I'm a hands-on CTO and full-stack engineer with 6+ years of experience building 
 - **Helpha** — Medicare Advantage, Medigap, Part D and SNP comparison, lead generation and licensed-agent workflows.
 - **Tiflicare** — billing, staff scheduling, attendance, parent communication and daily reports for childcare centres.
 - **LibertyWeather** — AI weather and storm-alert platform ([live demo](https://libertyweather.vercel.app)).
-- **Morfity / GrowCRM** — real-estate agency management systems with leads, inventory, invoicing and analytics.
+- **GrowCRM** - real-estate agency management system with leads, inventory, invoicing and analytics.
+- **Morfity** - digital agency website with services, projects, blog and contact flows.
 
 ### Tech stack
 
@@ -55,6 +56,6 @@ I'm a hands-on CTO and full-stack engineer with 6+ years of experience building 
 
 ### GitHub
 
-Most of my commercial work lives in private repositories. The public repos here are selected projects and experiments.
+My repositories are private — they contain client and commercial work. This profile README is the public overview.
 
 The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/mahmoud-ramadan-dev).
